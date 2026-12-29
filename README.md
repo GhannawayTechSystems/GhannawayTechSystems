@@ -166,7 +166,7 @@ Ghannaway Tech Systems is committed to contributing to that future.
 - **Website:** https://ghannawaytechsystems.com
 - **GitHub:** https://github.com/GhannawayTechSystems
 - **Email:** ghannawaytechsystems@gmail.com
-- **WhatsApp:** https://wa.me/254757041431?text=Hello%20Ghannaway%20Tech%20Systems
+- **WhatsApp:** https://wa.me/254757041431
 
 For business inquiries, partnerships, collaborations, technical support, and project discussions, feel free to reach out.
 
